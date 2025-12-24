@@ -23,7 +23,7 @@
 ### 2. Vercel 배포 (웹사이트 만들기)
 아래 버튼을 누르면 자동으로 내 Vercel 계정에 복사됩니다.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2F사용자명%2F레포지토리이름&env=NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FZoom-in-people%2Finvestment-log-public&env=NEXT_PUBLIC_SUPABASE_URL,NEXT_PUBLIC_SUPABASE_ANON_KEY)
 
 1. 위 버튼 클릭 후 GitHub 로그인.
 2. 저장소 이름 설정 후 **Create**.
@@ -31,4 +31,4 @@
 4. **Deploy** 클릭하면 끝!
 
 ---
-Made by [선생님닉네임]
+Made by Zoom-in-people
